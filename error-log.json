@@ -1,0 +1,24 @@
+[
+  {
+    "file": "d:\\programing of computer\\Telgram.s\\react\\کامل\\calculator react-js-app\\src\\calc\\Calculator.js",
+    "message": "'(' expected.",
+    "line": 32,
+    "timestamp": "2026-04-09T02:17:50.669Z",
+    "solution": "",
+    "keep": true,
+    "resolved": false,
+    "tags": [],
+    "uniqueId": "mnqukj0to3uhtj92ap"
+  },
+  {
+    "file": "d:\\programing of computer\\Telgram.s\\react\\کامل\\calculator react-js-app\\src\\calc\\Calculator.js",
+    "message": "')' expected.",
+    "line": 32,
+    "timestamp": "2026-04-09T02:17:52.693Z",
+    "solution": "",
+    "keep": true,
+    "resolved": false,
+    "tags": [],
+    "uniqueId": "mnqukkl1ugpp5305li"
+  }
+]
